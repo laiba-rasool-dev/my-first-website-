@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        body {
+         background: linear-gradient(135deg, #eaf2ff, #c5d9ff, #e8d5ff);
+            font-family: Arial;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        p {
+            color: #444;
+            font-size: 20px;
+        }
+nav {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+        nav a {
+            display: inline-block;
+            background-color: blue;
+            color: white;
+            padding: 12px 20px;
+            margin: 8px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        nav a:hover {
+            background-color: darkblue;
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .profile-card {
+            background-color: white;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 2px solid #c5d9ff;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        .profile-card img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid blue;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            margin-bottom: 15px;
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .skill-card {
+            background: #eaf2ff;
+            padding: 20px;
+            border-radius: 12px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px);
+            background: #d6e6ff;
+        }
+    
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    nav a {
+        padding: 10px;
+        margin: 4px;
+        font-size: 14px;
+    }
+
+    .profile-card {
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .skill-card {
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 90%;
+        padding: 12px;
+        margin: 8px;
+    }
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">My Skills</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+    <h1 id="home">Hello Laiba Rasool! My Website</h1>
+    <p>Welcome to my website.</p>
+
+    <h2 id="about">About Me</h2>
+
+    <div class="profile-card">
+
+        <img src="profile.png" alt="My Profile">
+
+       <h2>Hello! I am Laiba Rasool</h2>
+       <p>
+I'm an aspiring Web Developer with a strong interest in building modern, responsive, and user-friendly websites.
+I'm developing my skills in HTML, CSS, and JavaScript, while exploring the world of web development and digital technologies.
+My goal is to create meaningful digital experiences and grow into a professional Web Developer.
+</p>
+    </div>
+
+    <h2 id="skills">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <p>HTML - Beginner</p>
+        </div>
+
+        <div class="skill-card">
+            <p>CSS - Beginner</p>
+        </div>
+
+        <div class="skill-card">
+            <p>Web Development - Learning</p>
+        </div>
+
+        <div class="skill-card">
+            <p>Amazon VA - Learning</p>
+        </div>
+
+    </div>
+
+    <h2 id="contact">Contact Me</h2>
+    <div class="contact-form">
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+</div>
+
+</body>
+</html>
